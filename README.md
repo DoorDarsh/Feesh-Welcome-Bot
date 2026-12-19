@@ -8,3 +8,5 @@ It is called FEESH cause it's funny and much better than FISH.
 The icon is a Magikarp but posh, because saying FEESH is rich people language.
 
 Thank you!
+
+p.s, this was all ran on Nest.

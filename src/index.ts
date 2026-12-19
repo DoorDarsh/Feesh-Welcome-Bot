@@ -1,10 +1,7 @@
 import { App } from "@slack/bolt";
 import { config } from "dotenv";
-import { VercelReceiver } from "@vercel/slack-bolt";
 
 config();
-
-const receiver = new VercelReceiver
 
 const app = new App({
  token: process.env.SLACK_BOT_TOKEN!,
